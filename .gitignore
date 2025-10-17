@@ -1,0 +1,69 @@
+# ---> Go
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool
+*.out
+
+# Go workspace & build artifacts
+bin/
+build/
+dist/
+vendor/
+*.log
+
+# Go modules (keep go.mod & go.sum)
+# (You may comment this out if you vendor dependencies)
+# vendor/
+
+# Dependency directories (for older GOPATH projects)
+pkg/
+*.a
+
+# Temporary files
+*.tmp
+*.swp
+*.swo
+*.bak
+*.DS_Store
+
+# ---> Visual Studio Code
+.vscode/
+.history/
+*.code-workspace
+
+# VSCode extension files
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# ---> OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+Icon?
+__MACOSX/
+
+# ---> Environment & Config
+.env
+.env.*
+*.local
+*.secret
+
+# ---> IDE / Tools
+.idea/
+*.iml
+
+# ---> Logs
+*.log
+logs/
+*.log.*
